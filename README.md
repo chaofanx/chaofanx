@@ -123,11 +123,11 @@ C++                      1 repo              ⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀�
 
 ### Recent articles
 <!-- BLOG-POST-LIST:START -->
+- [TripMap 近期迭代复盘：从单人地图排程到多人协作旅行工作台](https://chaofan.xyz/posts/8901f707/)
 - [使用AI安排行程时如何保留已有的安排](https://chaofan.xyz/posts/e37140c2/)
 - [好用旅记中修改昵称后之前的账怎么算](https://chaofan.xyz/posts/83a8d4d/)
 - [Java如何读取大模型的流式响应](https://chaofan.xyz/posts/9fa266e5/)
 - [使用FastAPI导出Excel](https://chaofan.xyz/posts/c1912aa2/)
-- [好用旅记是怎么分账的](https://chaofan.xyz/posts/ad220288/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Steam recent playtime leaderboard
